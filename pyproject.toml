@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astock-backtest-engine"
+version = "1.0.0"
+description = "可扩展的 A 股回测框架: 85 信号原子 + 13 经典策略 + 网格引擎, 向量化 + Numba 加速"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "numba>=0.58",
+    "pydantic>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["astock_backtest*"]

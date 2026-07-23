@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Data (do not commit market data)
+*.parquet
+*.csv
+*.csv.gz
+astock_data/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup / scratch
+*.bak
+*.bak_*
+*.orig
